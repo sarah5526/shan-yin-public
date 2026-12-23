@@ -155,3 +155,11 @@ header .navwrap{height:52px;min-height:52px}
  .emergency-page .emergency-panel{padding:18px}
  .contact-page main,.privacy-page main{min-height:0}
 }
+
+/* Emergency: align all content beneath the film on the same center axis. */
+.emergency-page .film-note{max-width:966px;margin:14px auto 0;padding:0;text-align:center;text-wrap:balance;border-left:0}
+.emergency-page main>.section,.emergency-page .chapter-disclosures{width:calc(100% - 40px);max-width:966px;margin-left:auto;margin-right:auto;text-align:center}
+.emergency-page main>.section>p,.emergency-page .emergency-panel>p{margin-left:auto;margin-right:auto}
+.emergency-page .emergency-panel{margin-left:auto;margin-right:auto;text-align:center}
+.emergency-page .emergency-panel .knowledge,.emergency-page .emergency-panel .callout{margin-left:auto;margin-right:auto}
+@media(max-width:800px){.emergency-page main>.section .tiles>.tile:last-child:nth-child(odd){grid-column:1/-1;width:calc((100% - 12px)/2);justify-self:center}}
