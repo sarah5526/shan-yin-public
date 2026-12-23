@@ -163,3 +163,12 @@ header .navwrap{height:52px;min-height:52px}
 .emergency-page .emergency-panel{margin-left:auto;margin-right:auto;text-align:center}
 .emergency-page .emergency-panel .knowledge,.emergency-page .emergency-panel .callout{margin-left:auto;margin-right:auto}
 @media(max-width:800px){.emergency-page main>.section .tiles>.tile:last-child:nth-child(odd){grid-column:1/-1;width:calc((100% - 12px)/2);justify-self:center}}
+
+/* Public-site regression: preserve room for disclosure arrows and compact mobile pagination. */
+.journal-page #entries .article-disclosure summary{padding-right:48px}
+.journal-page #entries .article-disclosure summary::after{top:50%;transform:translateY(-50%)}
+@media(max-width:800px){.quiz-page #quiz-pager{flex-direction:row;flex-wrap:wrap;flex-basis:auto}}
+/* Restore the approved route comparison palette and keep reading links aligned on narrow screens. */
+.nature-page #chapter-4 table{background:#fff}
+.nature-page #chapter-4 table tbody th{background:#fff;color:var(--ink)}
+@media(max-width:760px){.prepare-page #essentials .promo-two-column .knowledge .read-more-row{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end}}
